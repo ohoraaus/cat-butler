@@ -462,6 +462,30 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
 .rl-btn svg{ width:15px; height:15px; flex:0 0 auto; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
 
+/* ================= 쿠팡 파트너스 추천 ================= */
+.shop-card{
+  margin-top:18px; padding:15px 14px 12px; border-radius:20px;
+  background:var(--card); border:1.5px solid var(--line);
+  box-shadow:0 8px 24px rgba(160,110,60,.1); text-align:center;
+}
+.shop-title{ font-family:var(--ff); font-weight:400; font-size:17px; line-height:1.35; color:var(--ink); }
+.shop-sub{ margin-top:2px; font-size:12.5px; line-height:1.5; color:var(--ink-3); word-break:keep-all; }
+.shop-links{ display:grid; gap:9px; margin-top:11px; }
+.shop-btn{
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  min-height:52px; padding:8px 12px; border-radius:15px;
+  font-family:var(--ff); font-size:16px; line-height:1.3; letter-spacing:-.01em;
+  color:var(--accent-deep); text-decoration:none; word-break:keep-all;
+  background:#FFFDF8; border:2px solid #F0B48E;
+  box-shadow:0 3px 0 rgba(201,106,63,.22);
+  transition:transform .08s ease, box-shadow .08s ease, background .15s ease;
+}
+.shop-btn:hover{ background:#FFF3E3; }
+.shop-btn:active{ transform:translateY(2px); box-shadow:0 1px 0 rgba(201,106,63,.22); }
+.shop-btn:focus-visible{ outline:3px solid rgba(233,137,94,.5); outline-offset:3px; }
+.shop-btn .sb-arrow{ font-size:13px; opacity:.85; flex:0 0 auto; }
+.shop-notice{ margin:10px 2px 0; font-size:11px; line-height:1.5; color:var(--ink-3); word-break:keep-all; }
+
 </style>
 </head>
 <body>
@@ -599,6 +623,20 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
       </div>
     </div>
 
+    <aside class="shop-card" id="shop-card" aria-label="쿠팡 파트너스 추천" data-i18n-aria="shopAria">
+      <h2 class="shop-title" data-i18n="shopTitle">🐾 합격 기념, 냥님께 선물 어떠세요?</h2>
+      <p class="shop-sub" data-i18n="shopSub">고양이 집사가 되어 준비해 볼 만한 아이템을 모아 봤어요.</p>
+      <div class="shop-links">
+        <a class="shop-btn" data-coupang="cat_treat" href="https://link.coupang.com/a/jF8ldo8unQ" target="_blank" rel="noopener noreferrer sponsored">
+          <span data-i18n="shopBtn1">🍬 짜먹는 고양이 간식 츄 보러가기</span><span class="sb-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="shop-btn" data-coupang="cat_litter" href="https://link.coupang.com/a/jF8nKTOD2O" target="_blank" rel="noopener noreferrer sponsored">
+          <span data-i18n="shopBtn2">🧹 블루펫 벤토나이트 고양이 모래 보러가기</span><span class="sb-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="shop-notice" data-i18n="shopNotice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </aside>
+
     <p class="fineprint" data-i18n-html="resultFineHtml">재미로 보는 모의고사예요 😄 실제 자격증이 아닙니다.<br>이미지와 결과는 이 기기에서만 만들어져요.</p>
     <aside class="res-links" aria-label="Threads @ohoraaus">
       <p class="rl-note" data-i18n="threadsNote">이 시험 만든 사람 구경하러 가기</p>
@@ -659,6 +697,12 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
     "startFineHtml": "재미로 보는 모의고사예요 😄 실제 자격증이 아닙니다.<br>고양이 행동학·수의학 공개 상식을 바탕으로 재구성",
     "threadsNote": "이 시험 만든 사람 구경하러 가기",
     "threadsBtn": "@ohoraaus 스레드 구경하기",
+    "shopAria": "쿠팡 파트너스 추천",
+    "shopTitle": "🐾 합격 기념, 냥님께 선물 어떠세요?",
+    "shopSub": "고양이 집사가 되어 준비해 볼 만한 아이템을 모아 봤어요.",
+    "shopBtn1": "🍬 짜먹는 고양이 간식 츄 보러가기",
+    "shopBtn2": "🧹 블루펫 벤토나이트 고양이 모래 보러가기",
+    "shopNotice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "defaultName": "예비 냥집사",
     "qCountTpl": "문제 <b>{n}</b> / 10",
     "progressAria": "시험 진행률",
@@ -924,6 +968,12 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
     "startFineHtml": "Just a fun practice quiz 😄 Not a real license.<br>Based on public knowledge of cat behavior and veterinary care",
     "threadsNote": "Take a look at the person behind this quiz",
     "threadsBtn": "Visit @ohoraaus on Threads",
+    "shopAria": "Coupang Partners picks",
+    "shopTitle": "🐾 Celebrating your pass — a little gift for your cat?",
+    "shopSub": "A few picks to help you get ready for life with a cat.",
+    "shopBtn1": "🍬 See squeezable cat treats",
+    "shopBtn2": "🧹 See Bluepet bentonite cat litter",
+    "shopNotice": "This post is part of Coupang Partners activity, and we may receive a commission from qualifying purchases.",
     "defaultName": "Future Cat Butler",
     "qCountTpl": "Question <b>{n}</b> / 10",
     "progressAria": "Test progress",
@@ -1189,6 +1239,12 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
     "startFineHtml": "楽しみのための模擬テストです 😄 本物の免許証ではありません。<br>猫の行動学・獣医学の公開情報をもとに再構成",
     "threadsNote": "この試験を作った人を見に行く",
     "threadsBtn": "@ohoraaus の Threads を見る",
+    "shopAria": "Coupang Partners おすすめ商品",
+    "shopTitle": "🐾 合格記念に、うちのニャンへのプレゼントはいかが？",
+    "shopSub": "猫執事として揃えておきたいアイテムを集めました。",
+    "shopBtn1": "🍬 なめらかタイプの猫おやつを見る",
+    "shopBtn2": "🧹 ベントナイト猫砂を見る",
+    "shopNotice": "この投稿は Coupang Partners 活動の一環として、購入に応じた手数料を受け取ることがあります。",
     "defaultName": "見習い猫執事",
     "qCountTpl": "第<b>{n}</b>問 / 10",
     "progressAria": "テストの進行状況",
@@ -1454,6 +1510,12 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
     "startFineHtml": "這是好玩的模擬測驗 😄 不是真正的證照。<br>依貓咪行為學與獸醫公開常識重新編寫",
     "threadsNote": "看看這個測驗的製作人",
     "threadsBtn": "逛逛 @ohoraaus 的 Threads",
+    "shopAria": "Coupang Partners 推薦商品",
+    "shopTitle": "🐾 慶祝合格，送家裡的貓咪一份禮物吧？",
+    "shopSub": "幫你準備和貓咪一起生活的實用好物。",
+    "shopBtn1": "🍬 看看管狀貓零食",
+    "shopBtn2": "🧹 看看膨潤土貓砂",
+    "shopNotice": "本文章為 Coupang Partners 活動的一部分，透過連結購買可能會獲得一定比例的佣金。",
     "defaultName": "準貓管家",
     "qCountTpl": "第 <b>{n}</b> 題 / 10",
     "progressAria": "測驗進度",
@@ -1791,6 +1853,10 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
     document.querySelectorAll('[data-i18n-html]').forEach(function(el){
       var k = el.getAttribute('data-i18n-html');
       if(T[k] != null){ el.innerHTML = T[k]; }
+    });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-aria');
+      if(T[k] != null){ el.setAttribute('aria-label', T[k]); }
     });
     $('input-name').placeholder = T.namePlaceholder;
 
@@ -2490,6 +2556,12 @@ html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
   document.querySelectorAll('.rl-btn').forEach(function(a){
     a.addEventListener('click', function(){
       track('threads_click', { place: a.getAttribute('data-place') || '', language: currentLang });
+    });
+  });
+
+  document.querySelectorAll('[data-coupang]').forEach(function(a){
+    a.addEventListener('click', function(){
+      track('coupang_click', { item: a.getAttribute('data-coupang'), language: currentLang });
     });
   });
 
