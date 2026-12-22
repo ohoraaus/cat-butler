@@ -446,6 +446,22 @@ html[lang="ja"] .fail-card .fc-cheer, html[lang="zh-Hant"] .fail-card .fc-cheer{
 .cert-stamp.fail{ --stamp:#6C7E90; font-size:17.5px; }
 html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
 
+/* ================= @ohoraaus 스레드 안내 ================= */
+.res-links{
+  margin-top:18px; padding:14px 14px 15px; border:2px dashed var(--line-2); border-radius:20px;
+  background:rgba(255,253,248,.75); text-align:center;
+}
+.res-links .rl-note{ font-family:var(--ff); font-size:14px; color:var(--ink-2); margin-bottom:10px; word-break:keep-all; }
+.rl-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px; max-width:100%;
+  min-height:46px; padding:0 17px; border-radius:13px; border:0;
+  background:var(--ink); color:#FFE9B8; font-family:var(--fu); font-size:14.5px; font-weight:700;
+  text-decoration:none; box-shadow:0 4px 0 rgba(61,44,30,.28);
+}
+.rl-btn:active{ transform:translateY(2px); box-shadow:0 2px 0 rgba(61,44,30,.28); }
+.rl-btn svg{ width:15px; height:15px; flex:0 0 auto; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+html[lang="ja"] .rl-note, html[lang="zh-Hant"] .rl-note{ font-weight:700; }
+
 </style>
 </head>
 <body>
@@ -495,6 +511,14 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
 
     <button type="button" id="btn-start" class="btn-primary" data-i18n="btnStart">시험 시작하기 🐾</button>
     <p class="fineprint" data-i18n-html="startFineHtml">재미로 보는 모의고사예요 😄 실제 자격증이 아닙니다.<br>고양이 행동학·수의학 공개 상식을 바탕으로 재구성</p>
+    <aside class="res-links" aria-label="Threads @ohoraaus">
+      <p class="rl-note" data-i18n="threadsNote">이 시험 만든 사람 구경하러 가기</p>
+      <a class="rl-btn" href="https://www.threads.com/@ohoraaus" target="_blank" rel="noopener noreferrer" data-place="start">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/></svg>
+        <span data-i18n="threadsBtn">@ohoraaus 스레드 구경하기</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </aside>
   </section>
 
   <!-- ================= 문제 화면 ================= -->
@@ -576,6 +600,14 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
     </div>
 
     <p class="fineprint" data-i18n-html="resultFineHtml">재미로 보는 모의고사예요 😄 실제 자격증이 아닙니다.<br>이미지와 결과는 이 기기에서만 만들어져요.</p>
+    <aside class="res-links" aria-label="Threads @ohoraaus">
+      <p class="rl-note" data-i18n="threadsNote">이 시험 만든 사람 구경하러 가기</p>
+      <a class="rl-btn" href="https://www.threads.com/@ohoraaus" target="_blank" rel="noopener noreferrer" data-place="result">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/></svg>
+        <span data-i18n="threadsBtn">@ohoraaus 스레드 구경하기</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </aside>
   </section>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -625,6 +657,8 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
     "nameHintHtml": "비워 두면 <b>예비 냥집사</b>로 응시해요 · 이름은 이 기기 밖으로 나가지 않아요",
     "btnStart": "시험 시작하기 🐾",
     "startFineHtml": "재미로 보는 모의고사예요 😄 실제 자격증이 아닙니다.<br>고양이 행동학·수의학 공개 상식을 바탕으로 재구성",
+    "threadsNote": "이 시험 만든 사람 구경하러 가기",
+    "threadsBtn": "@ohoraaus 스레드 구경하기",
     "defaultName": "예비 냥집사",
     "qCountTpl": "문제 <b>{n}</b> / 10",
     "progressAria": "시험 진행률",
@@ -888,6 +922,8 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
     "nameHintHtml": "Leave it blank to take the test as <b>Future Cat Butler</b> · Your name never leaves this device",
     "btnStart": "Start the Test 🐾",
     "startFineHtml": "Just a fun practice quiz 😄 Not a real license.<br>Based on public knowledge of cat behavior and veterinary care",
+    "threadsNote": "Take a look at the person behind this quiz",
+    "threadsBtn": "Visit @ohoraaus on Threads",
     "defaultName": "Future Cat Butler",
     "qCountTpl": "Question <b>{n}</b> / 10",
     "progressAria": "Test progress",
@@ -1151,6 +1187,8 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
     "nameHintHtml": "空欄のままなら<b>見習い猫執事</b>として受験します · 名前がこの端末の外に出ることはありません",
     "btnStart": "テストを始める 🐾",
     "startFineHtml": "楽しみのための模擬テストです 😄 本物の免許証ではありません。<br>猫の行動学・獣医学の公開情報をもとに再構成",
+    "threadsNote": "この試験を作った人を見に行く",
+    "threadsBtn": "@ohoraaus の Threads を見る",
     "defaultName": "見習い猫執事",
     "qCountTpl": "第<b>{n}</b>問 / 10",
     "progressAria": "テストの進行状況",
@@ -1414,6 +1452,8 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
     "nameHintHtml": "留空就以<b>準貓管家</b>應試 · 名字不會離開這台裝置",
     "btnStart": "開始測驗 🐾",
     "startFineHtml": "這是好玩的模擬測驗 😄 不是真正的證照。<br>依貓咪行為學與獸醫公開常識重新編寫",
+    "threadsNote": "看看這個測驗的製作人",
+    "threadsBtn": "逛逛 @ohoraaus 的 Threads",
     "defaultName": "準貓管家",
     "qCountTpl": "第 <b>{n}</b> 題 / 10",
     "progressAria": "測驗進度",
@@ -2444,6 +2484,12 @@ html[lang="en"] .cert-stamp.fail{ font-size:13.5px; }
       var code = btn.getAttribute('data-lang');
       if(code === currentLang) return;
       applyLang(code, { save: true });
+    });
+  });
+
+  document.querySelectorAll('.rl-btn').forEach(function(a){
+    a.addEventListener('click', function(){
+      track('threads_click', { place: a.getAttribute('data-place') || '', language: currentLang });
     });
   });
 
